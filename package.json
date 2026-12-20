@@ -1,0 +1,49 @@
+{
+  "name": "@goosetools/goose-tools",
+  "version": "0.2.1",
+  "mcpName": "io.github.goose-tools/goose-tools",
+  "description": "Check your site for search, AI answers and security. From the terminal or from your AI agent over MCP.",
+  "keywords": [
+    "seo",
+    "aeo",
+    "ai-crawlers",
+    "security-headers",
+    "mcp",
+    "claude-code",
+    "cursor"
+  ],
+  "homepage": "https://goosetools.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/goose-tools/goose-tools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/goose-tools/goose-tools/issues"
+  },
+  "license": "GPL-2.0-or-later",
+  "type": "module",
+  "bin": {
+    "goose-tools": "bin/goose-tools.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "lib",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "test": "node --test test/",
+    "test:pg": "node --test --test-concurrency=1 test/"
+  },
+  "exports": {
+    "./site": "./src/site/index.js",
+    "./package.json": "./package.json"
+  },
+  "devDependencies": {
+    "pg": "8.23.1",
+    "postgres": "4.1.1"
+  }
+}
