@@ -1,12 +1,22 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.goose-tools/goose-tools",
+  "title": "Goose Tools",
   "description": "Check your site for search, AI answers and security, from the terminal or your AI agent over MCP.",
   "repository": {
     "url": "https://github.com/goose-tools/goose-tools",
     "source": "github"
   },
   "websiteUrl": "https://goosetools.app",
+  "icons": [
+    {
+      "src": "https://goosetools.app/icon-400.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "400x400"
+      ]
+    }
+  ],
   "version": "0.2.2",
   "packages": [
     {
@@ -14,12 +24,27 @@
       "identifier": "@goosetools/goose-tools",
       "version": "0.2.2",
       "runtimeHint": "npx",
-      "runtimeArguments": [{ "type": "named", "name": "-y" }],
-      "packageArguments": [{ "type": "positional", "value": "mcp" }],
-      "transport": { "type": "stdio" }
+      "runtimeArguments": [
+        {
+          "type": "named",
+          "name": "-y"
+        }
+      ],
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ],
+      "transport": {
+        "type": "stdio"
+      }
     }
   ],
   "remotes": [
-    { "type": "streamable-http", "url": "https://goosetools.app/mcp" }
+    {
+      "type": "streamable-http",
+      "url": "https://goosetools.app/mcp"
+    }
   ]
 }
