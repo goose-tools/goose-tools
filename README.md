@@ -36,6 +36,12 @@ Cursor, in `.cursor/mcp.json`:
 }
 ```
 
+Chat apps, as a remote MCP server (nothing to install):
+
+```
+https://goosetools.app/mcp
+```
+
 Then ask: "Check yourproduct.dev and fix anything urgent." The agent gets each finding with its fix, edits your code,
 and checks again after you deploy.
 

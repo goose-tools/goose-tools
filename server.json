@@ -7,12 +7,12 @@
     "source": "github"
   },
   "websiteUrl": "https://goosetools.app",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "@goosetools/goose-tools",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "runtimeHint": "npx",
       "runtimeArguments": [{ "type": "named", "name": "-y" }],
       "packageArguments": [{ "type": "positional", "value": "mcp" }],

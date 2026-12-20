@@ -1,6 +1,6 @@
 {
   "name": "@goosetools/goose-tools",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "mcpName": "io.github.goose-tools/goose-tools",
   "description": "Check your site for search, AI answers and security. From the terminal or from your AI agent over MCP.",
   "keywords": [
@@ -10,7 +10,15 @@
     "security-headers",
     "mcp",
     "claude-code",
-    "cursor"
+    "cursor",
+    "nextjs",
+    "wordpress",
+    "woocommerce",
+    "analytics",
+    "privacy",
+    "cookieless",
+    "web-vitals",
+    "security"
   ],
   "homepage": "https://goosetools.app",
   "repository": {
