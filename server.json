@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.goose-tools/goose-tools",
+  "description": "Check your site for search, AI answers and security, from the terminal or your AI agent over MCP.",
+  "repository": {
+    "url": "https://github.com/goose-tools/goose-tools",
+    "source": "github"
+  },
+  "websiteUrl": "https://goosetools.app",
+  "version": "0.2.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@goosetools/goose-tools",
+      "version": "0.2.1",
+      "runtimeHint": "npx",
+      "runtimeArguments": [{ "type": "named", "name": "-y" }],
+      "packageArguments": [{ "type": "positional", "value": "mcp" }],
+      "transport": { "type": "stdio" }
+    }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://goosetools.app/mcp" }
+  ]
+}
